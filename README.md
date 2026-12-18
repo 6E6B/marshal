@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="data/io.github._6E6B.marshal.svg" alt="" width="96" height="96">
+<h1><img src="docs/images/banner.webp" width="100%" alt="Marshal"></h1>
 
-# Marshal
+**An MCP server manager for GNOME.**
 
-An MCP server manager for GNOME.
+[Install](#install) · [Features](#features) · [Agent configuration](#agent-configuration) · [Command line](#command-line)
 
 </div>
 

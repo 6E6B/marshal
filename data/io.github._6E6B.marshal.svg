@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <rect x="20" y="12" width="88" height="104" rx="12" fill="#77767b"/>
-  <rect x="20" y="12" width="88" height="96" rx="12" fill="#deddda"/>
-  <g fill="#5e5c64">
-    <rect x="32" y="24" width="64" height="20" rx="4"/>
-    <rect x="32" y="50" width="64" height="20" rx="4"/>
-    <rect x="32" y="76" width="64" height="20" rx="4"/>
-  </g>
-  <g fill="#f6f5f4">
-    <circle cx="42" cy="34" r="3"/><circle cx="42" cy="60" r="3"/><circle cx="42" cy="86" r="3"/>
-    <path d="M54 32h32v4H54zm0 26h32v4H54zm0 26h32v4H54z"/>
+  <title>Marshal</title>
+  <rect width="128" height="128" rx="29.44" fill="#F6C266"/>
+  <g fill="#0B0A09" fill-rule="evenodd" transform="translate(16 16) scale(1.5)">
+    <path d="M0 7C13 8 24 11 32 18C40 11 51 8 64 7
+      C62 15 56 21 46 25L59 23Q54 33 43 38L52 37
+      Q44 50 32 60Q20 50 12 37L21 38Q10 33 5 23L18 25
+      C8 21 2 15 0 7Z
+      M32 23L36 31L45 32L38.5 38.2L40 47
+      L32 42.8L24 47L25.5 38.2L19 32L28 31Z"/>
   </g>
 </svg>
